@@ -231,7 +231,7 @@ Each entry in [dl4m.bib](dl4m.bib) also displays additional information:
 
 ## Code without articles
 
-* [Deep learning driven jazz generation using Keras & Theano](https://github.com/jisungk/deepjazz) ⭐ 2,896 | 🐛 13 | 🌐 Python | 📅 2026-03-19
+* [Deep learning driven jazz generation using Keras & Theano](https://github.com/jisungk/deepjazz) ⭐ 2,895 | 🐛 13 | 🌐 Python | 📅 2026-03-19
 * [Finding the genre of a song with Deep Learning](https://github.com/despoisj/DeepAudioClassification) ⭐ 1,113 | 🐛 22 | 🌐 Python | 📅 2021-07-26
 * [Separating singing voice from music based on deep neural networks in Tensorflow](https://github.com/andabi/music-source-separation) ⭐ 798 | 🐛 44 | 🌐 Python | 📅 2019-03-18
 * [Music Genre Classification with LSTMs](https://github.com/ruohoruotsi/LSTM-Music-Genre-Classification) ⭐ 305 | 🐛 3 | 🌐 Python | 📅 2021-09-04
@@ -327,12 +327,12 @@ The list of conferences, journals and aggregators used to gather the proposed ma
 
 #### Audio
 
-* [Awesome Python](https://github.com/vinta/awesome-python#audio) ⭐ 337,725 | 🐛 18 | 🌐 Python | 📅 2026-11-28 - Audio section of Python resources
-* [WWW 2018 Challenge](https://www.crowdai.org/challenges/www-2018-challenge-learning-to-recognize-musical-genre) - Learning to Recognize Musical Genre on the [FMA](https://github.com/mdeff/fma) ⭐ 2,689 | 🐛 15 | 🌐 Jupyter Notebook | 📅 2023-01-05 dataset
-* [Awesome Music](https://github.com/ciconia/awesome-music) ⭐ 2,557 | 🐛 73 | 📅 2026-05-27 - Music softwares
-* [Awesome Python Scientific Audio](https://github.com/faroit/awesome-python-scientific-audio) ⭐ 1,724 | 🐛 41 | 📅 2026-09-11 - Python resources for Audio and Machine Learning
-* [Awesome Music Production](https://github.com/adius/awesome-music-production) ⭐ 1,575 | 🐛 18 | 📅 2026-11-08 - Music creation
-* [Awesome Web Audio](https://github.com/notthetup/awesome-webaudio) ⭐ 1,408 | 🐛 47 | 📅 2026-10-26 - WebAudio packages and resources
+* [Awesome Python](https://github.com/vinta/awesome-python#audio) ⭐ 337,976 | 🐛 19 | 🌐 Python | 📅 2026-11-28 - Audio section of Python resources
+* [WWW 2018 Challenge](https://www.crowdai.org/challenges/www-2018-challenge-learning-to-recognize-musical-genre) - Learning to Recognize Musical Genre on the [FMA](https://github.com/mdeff/fma) ⭐ 2,690 | 🐛 15 | 🌐 Jupyter Notebook | 📅 2023-01-05 dataset
+* [Awesome Music](https://github.com/ciconia/awesome-music) ⭐ 2,558 | 🐛 74 | 📅 2026-05-27 - Music softwares
+* [Awesome Python Scientific Audio](https://github.com/faroit/awesome-python-scientific-audio) ⭐ 1,724 | 🐛 42 | 📅 2026-09-11 - Python resources for Audio and Machine Learning
+* [Awesome Music Production](https://github.com/adius/awesome-music-production) ⭐ 1,576 | 🐛 19 | 📅 2026-11-08 - Music creation
+* [Awesome Web Audio](https://github.com/notthetup/awesome-webaudio) ⭐ 1,408 | 🐛 50 | 📅 2026-10-26 - WebAudio packages and resources
 * [Music generation with DL](https://github.com/umbrellabeach/music-generation-with-DL) ⭐ 728 | 🐛 1 | 📅 2021-08-02 - List of resources on music generation with deep learning
 * [DL4MIR tutorial with keras](https://github.com/tuwien-musicir/DL_MIR_Tutorial) ⭐ 51 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2017-10-04 - Tutorial for Deep Learning on Music Information Retrieval by [Thomas Lidy](http://ifs.tuwien.ac.at/~lidy/)
 * [DL4MIR tutorial](https://github.com/marl/dl4mir-tutorial) ⚠️ Archived - Python tutorials for learning to solve MIR tasks with DL
@@ -352,7 +352,7 @@ The list of conferences, journals and aggregators used to gather the proposed ma
 
 #### Music datasets
 
-* [Awesome public datasets](https://github.com/caesar0301/awesome-public-datasets) ⭐ 80,544 | 🐛 171 | 📅 2026-11-28
+* [Awesome public datasets](https://github.com/caesar0301/awesome-public-datasets) ⭐ 80,555 | 🐛 172 | 📅 2026-11-29
 * [Awesome music listening](https://github.com/ybayle/awesome-music-listening) ⭐ 169 | 🐛 10 | 📅 2025-10-14
 * [AudioContentAnalysis nearly exhaustive list of music-related datasets](http://www.audiocontentanalysis.org/data-sets/)
 * [Teaching MIR](https://teachingmir.wikispaces.com/Datasets)
@@ -363,15 +363,15 @@ The list of conferences, journals and aggregators used to gather the proposed ma
 
 #### Deep learning
 
-* General [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 544,380 | 🐛 103 | 📅 2026-09-02 lists
-* [ML from scratch](https://github.com/eriklindernoren/ML-From-Scratch) ⭐ 33,461 | 🐛 82 | 🌐 Python | 📅 2023-10-15 - Python implementations of ML models and algorithms from scratch from Data Mining to DL
-* [Awesome Deep Learning](https://github.com/ChristosChristofidis/awesome-deep-learning) ⭐ 29,239 | 🐛 90 | 📅 2025-05-26 - General deep learning resources
-* [Cheatsheets AI](https://github.com/kailashahirwar/cheatsheets-ai) ⭐ 15,442 | 🐛 12 | 📅 2019-10-19 - Cheat Sheets for Keras, neural networks, scikit-learn,...
-* [GitHub repo for sklearn add-on for imbalanced learning](https://github.com/scikit-learn-contrib/imbalanced-learn) ⭐ 7,139 | 🐛 116 | 🌐 Python | 📅 2026-06-29 - ML in uneven datasets
+* General [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 544,939 | 🐛 103 | 📅 2026-09-02 lists
+* [ML from scratch](https://github.com/eriklindernoren/ML-From-Scratch) ⭐ 33,470 | 🐛 82 | 🌐 Python | 📅 2023-10-15 - Python implementations of ML models and algorithms from scratch from Data Mining to DL
+* [Awesome Deep Learning](https://github.com/ChristosChristofidis/awesome-deep-learning) ⭐ 29,245 | 🐛 90 | 📅 2025-05-26 - General deep learning resources
+* [Cheatsheets AI](https://github.com/kailashahirwar/cheatsheets-ai) ⭐ 15,441 | 🐛 12 | 📅 2019-10-19 - Cheat Sheets for Keras, neural networks, scikit-learn,...
+* [GitHub repo for sklearn add-on for imbalanced learning](https://github.com/scikit-learn-contrib/imbalanced-learn) ⭐ 7,139 | 🐛 118 | 🌐 Python | 📅 2026-06-29 - ML in uneven datasets
 * [Awesome RNNs](https://github.com/kjw0612/awesome-rnn) ⭐ 6,206 | 🐛 4 | 📅 2022-02-03 - RNNs code, theory and applications
 * [DL PaperNotes](https://github.com/dennybritz/deeplearning-papernotes) ⭐ 4,422 | 🐛 6 | 📅 2018-02-13 - Summaries and notes on general deep learning research papers
 * [Model Convertors](https://github.com/ysh329/deep-learning-model-convertor) ⭐ 3,235 | 🐛 2 | 📅 2023-06-26 - Convertors for DL frameworks and backend
-* [Awesome Deep Learning Resources](https://github.com/endymecy/awesome-deeplearning-resources) ⭐ 3,039 | 🐛 1 | 📅 2026-11-14 - Papers regarding deep learning and deep reinforcement learning
+* [Awesome Deep Learning Resources](https://github.com/endymecy/awesome-deeplearning-resources) ⭐ 3,038 | 🐛 1 | 📅 2026-11-14 - Papers regarding deep learning and deep reinforcement learning
 * [Deep architecture genealogy](https://github.com/hunkim/deep_architecture_genealogy) ⭐ 1,222 | 🐛 6 | 🌐 Python | 📅 2021-02-14 - Genealogy of DL architectures
 * [DLPaper2Code: Auto-generation of Code from Deep Learning Research Papers](https://arxiv.org/abs/1711.03543) -
 * [Deep Learning as an Engineer](http://www.univie.ac.at/nuhag-php/dateien/talks/3358_schlueter.pdf) - Slides from Jan Schlüter
@@ -396,7 +396,7 @@ The list of conferences, journals and aggregators used to gather the proposed ma
 
 If you use the information contained in this repository, please let us know! This repository is cited by:
 
-* [Awesome Deep Learning](https://github.com/ChristosChristofidis/awesome-deep-learning) ⭐ 29,239 | 🐛 90 | 📅 2025-05-26
+* [Awesome Deep Learning](https://github.com/ChristosChristofidis/awesome-deep-learning) ⭐ 29,245 | 🐛 90 | 📅 2025-05-26
 * [Alexander Schindler](https://twitter.com/Slychief/status/915218386421997568)
 * [Meinard Müller, Christof Weiss, Stefan Balke](https://www.audiolabs-erlangen.de/resources/MIR/2017-GI-Tutorial-Musik/2017_MuellerWeissBalke_GI_DeepLearningMIR.pdf)
 * [WWW 2018 Challenge: Learning to Recognize Musical Genre](https://www.crowdai.org/challenges/www-2018-challenge-learning-to-recognize-musical-genre)
@@ -419,4 +419,4 @@ This project use another projects and you may refer to them for appropriate lice
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
