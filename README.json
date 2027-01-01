@@ -82,7 +82,7 @@
             "open_issues": 5,
             "owner": "IraKorshunova",
             "repo": "folk-rnn",
-            "stars": 342,
+            "stars": 340,
             "topics": []
           },
           "first_seen": "2026-08-28T23:40:25.876Z"
@@ -103,7 +103,7 @@
             "open_issues": 22,
             "owner": "Ghadjeres",
             "repo": "DeepBach",
-            "stars": 519,
+            "stars": 520,
             "topics": []
           },
           "first_seen": "2026-08-28T23:40:25.876Z"
@@ -208,7 +208,7 @@
             "open_issues": 12,
             "owner": "soroushmehr",
             "repo": "sampleRNN_ICLR2017",
-            "stars": 543,
+            "stars": 544,
             "topics": []
           },
           "first_seen": "2026-08-28T23:40:25.876Z"
@@ -229,7 +229,7 @@
             "open_issues": 5,
             "owner": "IraKorshunova",
             "repo": "folk-rnn",
-            "stars": 342,
+            "stars": 340,
             "topics": []
           },
           "first_seen": "2026-08-28T23:40:25.876Z"
@@ -281,7 +281,7 @@
             "open_issues": 3,
             "owner": "MTG",
             "repo": "DeepConvSep",
-            "stars": 484,
+            "stars": 483,
             "topics": [
               "audio-synthesis",
               "convolutional-neural-networks",
@@ -526,7 +526,7 @@
             "open_issues": 3,
             "owner": "MTG",
             "repo": "DeepConvSep",
-            "stars": 484,
+            "stars": 483,
             "topics": [
               "audio-synthesis",
               "convolutional-neural-networks",
@@ -558,7 +558,7 @@
             "open_issues": 3,
             "owner": "MTG",
             "repo": "DeepConvSep",
-            "stars": 484,
+            "stars": 483,
             "topics": [
               "audio-synthesis",
               "convolutional-neural-networks",
@@ -680,7 +680,7 @@
             "open_issues": 0,
             "owner": "jordipons",
             "repo": "ICASSP2017",
-            "stars": 16,
+            "stars": 15,
             "topics": []
           },
           "first_seen": "2026-08-28T23:40:25.876Z"
@@ -728,7 +728,7 @@
             "open_issues": 0,
             "owner": "jordipons",
             "repo": "EUSIPCO2017",
-            "stars": 24,
+            "stars": 23,
             "topics": []
           },
           "first_seen": "2026-08-28T23:40:25.876Z"
@@ -770,7 +770,7 @@
             "open_issues": 6,
             "owner": "CarlSouthall",
             "repo": "ADTLib",
-            "stars": 210,
+            "stars": 213,
             "topics": []
           },
           "first_seen": "2026-08-28T23:40:25.876Z"
@@ -791,7 +791,7 @@
             "open_issues": 5,
             "owner": "IraKorshunova",
             "repo": "folk-rnn",
-            "stars": 342,
+            "stars": 340,
             "topics": []
           },
           "first_seen": "2026-08-28T23:40:25.876Z"
@@ -851,10 +851,10 @@
             "language": "C",
             "license": "BSD-3-Clause",
             "last_commit": "2025-02-22T23:58:31Z",
-            "open_issues": 208,
+            "open_issues": 217,
             "owner": "xiph",
             "repo": "rnnoise",
-            "stars": 5988,
+            "stars": 6030,
             "topics": [
               "audio",
               "c",
@@ -880,7 +880,7 @@
             "open_issues": 21,
             "owner": "salu133445",
             "repo": "musegan",
-            "stars": 2046,
+            "stars": 2048,
             "topics": [
               "gan",
               "generative-adversarial-network",
@@ -908,7 +908,7 @@
             "open_issues": 428,
             "owner": "magenta",
             "repo": "magenta",
-            "stars": 19775,
+            "stars": 19764,
             "topics": []
           },
           "first_seen": "2026-08-28T23:40:25.876Z"
@@ -950,7 +950,7 @@
             "open_issues": 8,
             "owner": "dada-bots",
             "repo": "dadaGP",
-            "stars": 179,
+            "stars": 185,
             "topics": []
           },
           "first_seen": "2026-08-28T23:40:25.876Z"
@@ -977,7 +977,7 @@
             "open_issues": 13,
             "owner": "jisungk",
             "repo": "deepjazz",
-            "stars": 2895,
+            "stars": 2893,
             "topics": [
               "deep-learning",
               "jazz",
@@ -1008,7 +1008,7 @@
             "open_issues": 22,
             "owner": "despoisj",
             "repo": "DeepAudioClassification",
-            "stars": 1113,
+            "stars": 1112,
             "topics": [
               "artificial-intelligence",
               "deep-learning",
@@ -1035,7 +1035,7 @@
             "open_issues": 44,
             "owner": "andabi",
             "repo": "music-source-separation",
-            "stars": 798,
+            "stars": 797,
             "topics": []
           },
           "first_seen": "2026-08-28T23:40:25.876Z"
@@ -1261,11 +1261,11 @@
                 "id": 21289110,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T23:04:26Z",
+                "last_commit": "2027-01-01T18:14:31Z",
                 "open_issues": 22,
                 "owner": "vinta",
                 "repo": "awesome-python",
-                "stars": 338510,
+                "stars": 344099,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -1290,10 +1290,10 @@
                 "language": "Jupyter Notebook",
                 "license": "MIT",
                 "last_commit": "2023-01-05T15:15:38Z",
-                "open_issues": 15,
+                "open_issues": 16,
                 "owner": "mdeff",
                 "repo": "fma",
-                "stars": 2692,
+                "stars": 2711,
                 "topics": [
                   "dataset",
                   "deep-learning",
@@ -1319,10 +1319,10 @@
                 "language": null,
                 "license": null,
                 "last_commit": "2026-05-27T20:46:02Z",
-                "open_issues": 77,
+                "open_issues": 108,
                 "owner": "noteflakes",
                 "repo": "awesome-music",
-                "stars": 2561,
+                "stars": 2585,
                 "topics": [
                   "audio",
                   "awesome",
@@ -1352,10 +1352,10 @@
                 "language": null,
                 "license": null,
                 "last_commit": "2026-09-11T14:01:38Z",
-                "open_issues": 42,
+                "open_issues": 50,
                 "owner": "faroit",
                 "repo": "awesome-python-scientific-audio",
-                "stars": 1724,
+                "stars": 1730,
                 "topics": [
                   "audio",
                   "awesome-list",
@@ -1377,10 +1377,10 @@
                 "language": null,
                 "license": "ISC",
                 "last_commit": "2026-11-08T07:23:39Z",
-                "open_issues": 23,
+                "open_issues": 40,
                 "owner": "ad-si",
                 "repo": "awesome-music-production",
-                "stars": 1579,
+                "stars": 1607,
                 "topics": [
                   "audio",
                   "instrument",
@@ -1408,10 +1408,10 @@
                 "language": null,
                 "license": null,
                 "last_commit": "2026-11-30T08:04:24Z",
-                "open_issues": 22,
+                "open_issues": 105,
                 "owner": "notthetup",
                 "repo": "awesome-webaudio",
-                "stars": 1410,
+                "stars": 1426,
                 "topics": [
                   "audio",
                   "awesome",
@@ -1439,7 +1439,7 @@
                 "open_issues": 1,
                 "owner": "umbrellabeach",
                 "repo": "music-generation-with-DL",
-                "stars": 728,
+                "stars": 727,
                 "topics": [
                   "deep-learning",
                   "gan",
@@ -1510,11 +1510,11 @@
                 "id": 26898879,
                 "language": null,
                 "license": "MIT",
-                "last_commit": "2026-12-02T07:01:55Z",
-                "open_issues": 173,
+                "last_commit": "2027-01-01T17:33:33Z",
+                "open_issues": 147,
                 "owner": "awesomedata",
                 "repo": "awesome-public-datasets",
-                "stars": 80607,
+                "stars": 81303,
                 "topics": [
                   "aaron-swartz",
                   "awesome-public-datasets",
@@ -1537,10 +1537,10 @@
                 "language": null,
                 "license": "GPL-3.0",
                 "last_commit": "2025-10-14T15:27:58Z",
-                "open_issues": 12,
+                "open_issues": 17,
                 "owner": "ybayle",
                 "repo": "awesome-music-listening",
-                "stars": 169,
+                "stars": 170,
                 "topics": [
                   "awesome",
                   "list",
@@ -1571,10 +1571,10 @@
                 "language": null,
                 "license": "CC0-1.0",
                 "last_commit": "2026-09-02T02:10:47Z",
-                "open_issues": 102,
+                "open_issues": 101,
                 "owner": "sindresorhus",
                 "repo": "awesome",
-                "stars": 546293,
+                "stars": 562531,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -1598,10 +1598,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2023-10-15T06:05:06Z",
-                "open_issues": 82,
+                "open_issues": 83,
                 "owner": "eriklindernoren",
                 "repo": "ML-From-Scratch",
-                "stars": 33483,
+                "stars": 33581,
                 "topics": [
                   "data-mining",
                   "data-science",
@@ -1627,10 +1627,10 @@
                 "language": null,
                 "license": null,
                 "last_commit": "2025-05-26T12:28:00Z",
-                "open_issues": 90,
+                "open_issues": 92,
                 "owner": "ChristosChristofidis",
                 "repo": "awesome-deep-learning",
-                "stars": 29252,
+                "stars": 29345,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -1661,7 +1661,7 @@
                 "open_issues": 12,
                 "owner": "kailashahirwar",
                 "repo": "cheatsheets-ai",
-                "stars": 15442,
+                "stars": 15441,
                 "topics": [
                   "artificial-intelligence",
                   "deep-learning",
@@ -1686,11 +1686,11 @@
                 "id": 23011147,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-06-29T16:33:16Z",
-                "open_issues": 118,
+                "last_commit": "2026-12-28T12:56:00Z",
+                "open_issues": 145,
                 "owner": "scikit-learn-contrib",
                 "repo": "imbalanced-learn",
-                "stars": 7139,
+                "stars": 7151,
                 "topics": [
                   "data-analysis",
                   "data-science",
@@ -1717,7 +1717,7 @@
                 "open_issues": 4,
                 "owner": "kjw0612",
                 "repo": "awesome-rnn",
-                "stars": 6206,
+                "stars": 6205,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:40:25.876Z"
@@ -1759,7 +1759,7 @@
                 "open_issues": 2,
                 "owner": "ysh329",
                 "repo": "deep-learning-model-convertor",
-                "stars": 3235,
+                "stars": 3231,
                 "topics": [
                   "awesome-list",
                   "caffe",
@@ -1792,10 +1792,10 @@
                 "language": null,
                 "license": "MIT",
                 "last_commit": "2026-11-14T04:17:29Z",
-                "open_issues": 1,
+                "open_issues": 4,
                 "owner": "endymecy",
                 "repo": "awesome-deeplearning-resources",
-                "stars": 3038,
+                "stars": 3041,
                 "topics": [
                   "code",
                   "corpus",
@@ -1823,10 +1823,10 @@
                 "language": "Python",
                 "license": null,
                 "last_commit": "2021-02-14T04:24:09Z",
-                "open_issues": 6,
+                "open_issues": 7,
                 "owner": "hunkim",
                 "repo": "deep_architecture_genealogy",
-                "stars": 1222,
+                "stars": 1223,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:40:25.876Z"
@@ -1855,10 +1855,10 @@
             "language": null,
             "license": null,
             "last_commit": "2025-05-26T12:28:00Z",
-            "open_issues": 90,
+            "open_issues": 92,
             "owner": "ChristosChristofidis",
             "repo": "awesome-deep-learning",
-            "stars": 29252,
+            "stars": 29345,
             "topics": [
               "awesome",
               "awesome-list",
@@ -1895,7 +1895,7 @@
             "open_issues": 3,
             "owner": "ddbeck",
             "repo": "readme-checklist",
-            "stars": 668,
+            "stars": 669,
             "topics": []
           },
           "first_seen": "2026-08-28T23:40:25.876Z"
@@ -1912,11 +1912,11 @@
             "id": 7460583,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-30T06:23:31Z",
-            "open_issues": 18,
+            "last_commit": "2026-12-27T06:02:03Z",
+            "open_issues": 28,
             "owner": "sciunto-org",
             "repo": "python-bibtexparser",
-            "stars": 573,
+            "stars": 574,
             "topics": [
               "bibtex",
               "bibtex-files",
@@ -1931,7 +1931,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T12:39:48.480Z",
+    "last_updated": "2027-01-01T21:27:48.856Z",
     "original_repository_info": {
       "archived": false,
       "description": "List of articles related to deep learning applied to music",
@@ -1940,10 +1940,10 @@
       "language": "TeX",
       "license": "MIT",
       "last_commit": "2023-12-15T16:51:26Z",
-      "open_issues": 10,
+      "open_issues": 11,
       "owner": "ybayle",
       "repo": "awesome-deep-learning-music",
-      "stars": 3005,
+      "stars": 3012,
       "topics": [
         "article",
         "audio",
